@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+<channel>
+  <title>Next.js Blog Platform</title>
+  <link>http://localhost:3000</link>
+  <description>A production-ready Next.js Blog Platform using SSG and MDX.</description>
+  
+  <item>
+    <title>Mock Post 12</title>
+    <link>http://localhost:3000/posts/post-12</link>
+    <description>This is the excerpt for mock post number 12. It is used to test the pagination feature.</description>
+    <pubDate>Fri, 12 Jan 2024 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Mock Post 11</title>
+    <link>http://localhost:3000/posts/post-11</link>
+    <description>This is the excerpt for mock post number 11. It is used to test the pagination feature.</description>
+    <pubDate>Thu, 11 Jan 2024 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Mock Post 10</title>
+    <link>http://localhost:3000/posts/post-10</link>
+    <description>This is the excerpt for mock post number 10. It is used to test the pagination feature.</description>
+    <pubDate>Wed, 10 Jan 2024 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Mock Post 9</title>
+    <link>http://localhost:3000/posts/post-9</link>
+    <description>This is the excerpt for mock post number 9. It is used to test the pagination feature.</description>
+    <pubDate>Tue, 09 Jan 2024 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Mock Post 8</title>
+    <link>http://localhost:3000/posts/post-8</link>
+    <description>This is the excerpt for mock post number 8. It is used to test the pagination feature.</description>
+    <pubDate>Mon, 08 Jan 2024 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Mock Post 7</title>
+    <link>http://localhost:3000/posts/post-7</link>
+    <description>This is the excerpt for mock post number 7. It is used to test the pagination feature.</description>
+    <pubDate>Sun, 07 Jan 2024 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Mock Post 6</title>
+    <link>http://localhost:3000/posts/post-6</link>
+    <description>This is the excerpt for mock post number 6. It is used to test the pagination feature.</description>
+    <pubDate>Sat, 06 Jan 2024 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Mock Post 5</title>
+    <link>http://localhost:3000/posts/post-5</link>
+    <description>This is the excerpt for mock post number 5. It is used to test the pagination feature.</description>
+    <pubDate>Fri, 05 Jan 2024 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Mock Post 4</title>
+    <link>http://localhost:3000/posts/post-4</link>
+    <description>This is the excerpt for mock post number 4. It is used to test the pagination feature.</description>
+    <pubDate>Thu, 04 Jan 2024 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Mock Post 3</title>
+    <link>http://localhost:3000/posts/post-3</link>
+    <description>This is the excerpt for mock post number 3. It is used to test the pagination feature.</description>
+    <pubDate>Wed, 03 Jan 2024 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Mock Post 2</title>
+    <link>http://localhost:3000/posts/post-2</link>
+    <description>This is the excerpt for mock post number 2. It is used to test the pagination feature.</description>
+    <pubDate>Tue, 02 Jan 2024 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>Mock Post 1</title>
+    <link>http://localhost:3000/posts/post-1</link>
+    <description>This is the excerpt for mock post number 1. It is used to test the pagination feature.</description>
+    <pubDate>Mon, 01 Jan 2024 00:00:00 GMT</pubDate>
+  </item>
+</channel>
+</rss>
